@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">NOVA Store</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="cart-btn" class="cart-btn" aria-label="Shopping cart">🛒 (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Modern eCommerce UI</span>
+        <h1>Shop smarter with a clean and modern online store.</h1>
+        <p>
+          A stylish storefront with product browsing, category filters, search,
+          shopping cart, and conversion-focused sections.
+        </p>
+        <div class="hero-buttons">
+          <a href="#shop" class="btn primary">Shop Now</a>
+          <a href="#features" class="btn secondary">View Collection</a>
+        </div>
+      </div>
+      <div class="hero-image-card">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1400&q=80" alt="Shopping hero image" />
+        <div class="promo-card">
+          <p>This week only</p>
+          <h3>Up to 30% off selected items</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features-section">
+    <div class="container features-grid">
+      <div class="feature-card">
+        <h3>Fast Delivery</h3>
+        <p>Quick shipping and smooth order tracking for your customers.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Secure Checkout</h3>
+        <p>Trusted payment flow and customer protection at every step.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Easy Returns</h3>
+        <p>Simple return process that helps build confidence and trust.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" class="shop-section">
+    <div class="container">
+      <div class="shop-top">
+        <div>
+          <h2>Featured Products</h2>
+          <p>Browse by category and search for your next item.</p>
+        </div>
+        <input type="text" id="search-input" placeholder="Search products..." aria-label="Search products" />
+      </div>
+
+      <div class="categories" id="category-buttons"></div>
+      <div class="products-grid" id="product-list"></div>
+    </div>
+  </section>
+
+  <section class="banner-section">
+    <div class="container banner">
+      <div>
+        <p class="banner-label">Special Collection</p>
+        <h2>Built for brands that want a premium online look.</h2>
+        <p>
+          This template is a strong starting point for fashion, accessories,
+          lifestyle, tech, or home product stores.
+        </p>
+      </div>
+      <a href="#contact" class="btn secondary">Launch Your Store</a>
+    </div>
+  </section>
+
+  <section id="contact" class="newsletter-section">
+    <div class="container newsletter-grid">
+      <div>
+        <h2>Stay updated</h2>
+        <p>Subscribe for new arrivals, offers, and exclusive product drops.</p>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" aria-label="Email address" />
+        <button type="submit" class="btn primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 NOVA Store. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <aside id="cart-panel" class="cart-panel hidden">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart">×</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong>$<span id="cart-total">0.00</span></strong>
+      </div>
+      <button id="checkout-btn" class="btn primary full">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

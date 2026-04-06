@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | NOVA Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="checkout-header">
+    <div class="container">
+      <a href="index.html" class="back-link">← Continue shopping</a>
+      <h1>Checkout</h1>
+    </div>
+  </header>
+
+  <main class="container checkout-layout">
+    <section class="checkout-form-card">
+      <h2>Shipping Details</h2>
+      <form id="checkout-form" class="checkout-form">
+        <label>
+          Full Name
+          <input type="text" name="fullName" aria-label="Full Name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" aria-label="Email" required />
+        </label>
+        <label>
+          Address
+          <input type="text" name="address" aria-label="Address" required />
+        </label>
+        <div class="row">
+          <label>
+            City
+            <input type="text" name="city" aria-label="City" required />
+          </label>
+          <label>
+            ZIP Code
+            <input type="text" name="zipCode" aria-label="ZIP Code" required />
+          </label>
+        </div>
+
+        <h3>Payment</h3>
+        <label>
+          Card Number
+          <input type="text" name="cardNumber" placeholder="1234 5678 9012 3456" aria-label="Card Number" required />
+        </label>
+        <div class="row">
+          <label>
+            Expiry
+            <input type="text" name="expiry" placeholder="MM/YY" aria-label="Expiry date" required />
+          </label>
+          <label>
+            CVV
+            <input type="password" name="cvv" maxlength="4" aria-label="CVV" required />
+          </label>
+        </div>
+
+        <button type="submit" class="place-order-btn">Place Order</button>
+      </form>
+      <p id="order-message" class="order-message"></p>
+    </section>
+
+    <aside class="summary-card">
+      <h2>Order Summary</h2>
+      <div id="checkout-items" class="checkout-items"></div>
+      <div class="summary-total">
+        <span>Total</span>
+        <strong>$<span id="checkout-total">0.00</span></strong>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
